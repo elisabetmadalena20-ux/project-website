@@ -1,0 +1,1329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="utama">
+        <div class="navbar">
+            <div class="bks-navbar">
+                <div class="navbar-satu">
+                    <img src="igs.jpg" alt="">
+                    <p>Ignatius Global School</p>
+                </div>
+               <div class="navbar-dua">
+    <div class="dropdown-container">
+        <p id="textMenuData" class="menu-trigger" onclick="toggleMenu(event)" > 
+            Menu <span class="arrow" style="background-color: navy;">▾</span>
+        </p>
+        
+      <div id="dropdownMenu" class="dropdown-card">
+    <a href="#" onclick="showKaryawanCard(event)">Karyawan </a>
+    <a href="#" onclick="showStaffCard(event)">Staff</a>
+    <a href="#" onclick="showSiswaCard(event)">Siswa</a>
+    <a href="#" onclick="showOsisCard(event)">Osis</a>
+    <a href="#" onclick="showAlumniCard(event)">Alumni </a>
+</div>
+    </div>
+</div>
+
+<div id="karyawanCardBox" class="employee-profile-card">
+    <div class="card-header">
+        <h3>Daftar Data Karyawan</h3>
+        <span class="close-btn" onclick="closeKaryawanCard()">&times;</span>
+    </div>
+    
+    <div class="card-body-container">
+        
+        <div class="single-card">
+            <div class="profile-photo">
+                <img src="https://via.placeholder.com/80" alt="Foto Karyawan">
+            </div>
+            <div class="profile-info">
+                <p><strong>Nama:</strong> <span>Alex Severus</span></p>
+                <p><strong>Jabatan:</strong> <span>Software Engineer</span></p>
+                <p><strong>Tahun Bekerja:</strong> <span>2021</span></p>
+            </div>
+        </div>
+
+        <div class="single-card">
+            <div class="profile-photo">
+                <img src="https://via.placeholder.com/80/0000ff/ffffff" alt="Foto Karyawan">
+            </div>
+            <div class="profile-info">
+                <p><strong>Nama:</strong> <span>Budi Santoso</span></p>
+                <p><strong>Jabatan:</strong> <span>Project Manager</span></p>
+                <p><strong>Tahun Bekerja:</strong> <span>2019</span></p>
+            </div>
+        </div>
+
+        <div class="single-card">
+            <div class="profile-photo">
+                <img src="https://via.placeholder.com/80/008000/ffffff" alt="Foto Karyawan">
+            </div>
+            <div class="profile-info">
+                <p><strong>Nama:</strong> <span>Citra Lestari</span></p>
+                <p><strong>Jabatan:</strong> <span>UI/UX Designer</span></p>
+                <p><strong>Tahun Bekerja:</strong> <span>2023</span></p>
+            </div>
+        </div>
+
+        <div class="single-card">
+            <div class="profile-photo">
+                <img src="https://via.placeholder.com/80/008000/ffffff" alt="Foto Karyawan">
+            </div>
+            <div class="profile-info">
+                <p><strong>Nama:</strong> <span>Citra Lestari</span></p>
+                <p><strong>Jabatan:</strong> <span>UI/UX Designer</span></p>
+                <p><strong>Tahun Bekerja:</strong> <span>2023</span></p>
+            </div>
+        </div>
+
+        <div class="single-card">
+            <div class="profile-photo">
+                <img src="https://via.placeholder.com/80/008000/ffffff" alt="Foto Karyawan">
+            </div>
+            <div class="profile-info">
+                <p><strong>Nama:</strong> <span>Citra Lestari</span></p>
+                <p><strong>Jabatan:</strong> <span>UI/UX Designer</span></p>
+                <p><strong>Tahun Bekerja:</strong> <span>2023</span></p>
+            </div>
+        </div>
+
+        <div class="single-card">
+            <div class="profile-photo">
+                <img src="https://via.placeholder.com/80/008000/ffffff" alt="Foto Karyawan">
+            </div>
+            <div class="profile-info">
+                <p><strong>Nama:</strong> <span>Citra Lestari</span></p>
+                <p><strong>Jabatan:</strong> <span>UI/UX Designer</span></p>
+                <p><strong>Tahun Bekerja:</strong> <span>2023</span></p>
+            </div>
+        </div>
+
+        <div class="single-card">
+            <div class="profile-photo">
+                <img src="https://via.placeholder.com/80/008000/ffffff" alt="Foto Karyawan">
+            </div>
+            <div class="profile-info">
+                <p><strong>Nama:</strong> <span>Citra Lestari</span></p>
+                <p><strong>Jabatan:</strong> <span>UI/UX Designer</span></p>
+                <p><strong>Tahun Bekerja:</strong> <span>2023</span></p>
+            </div>
+        </div>
+
+        <div class="single-card">
+            <div class="profile-photo">
+                <img src="https://via.placeholder.com/80/008000/ffffff" alt="Foto Karyawan">
+            </div>
+            <div class="profile-info">
+                <p><strong>Nama:</strong> <span>Citra Lestari</span></p>
+                <p><strong>Jabatan:</strong> <span>UI/UX Designer</span></p>
+                <p><strong>Tahun Bekerja:</strong> <span>2023</span></p>
+            </div>
+        </div>
+
+        <div class="single-card">
+            <div class="profile-photo">
+                <img src="https://via.placeholder.com/80/008000/ffffff" alt="Foto Karyawan">
+            </div>
+            <div class="profile-info">
+                <p><strong>Nama:</strong> <span>Citra Lestari</span></p>
+                <p><strong>Jabatan:</strong> <span>UI/UX Designer</span></p>
+                <p><strong>Tahun Bekerja:</strong> <span>2023</span></p>
+            </div>
+        </div>
+
+        <div class="single-card">
+            <div class="profile-photo">
+                <img src="https://via.placeholder.com/80/008000/ffffff" alt="Foto Karyawan">
+            </div>
+            <div class="profile-info">
+                <p><strong>Nama:</strong> <span>Citra Lestari</span></p>
+                <p><strong>Jabatan:</strong> <span>UI/UX Designer</span></p>
+                <p><strong>Tahun Bekerja:</strong> <span>2023</span></p>
+            </div>
+        </div>
+        </div>
+</div>
+<div id="staffCardBox" class="employee-profile-card">
+    <div class="card-header" style="background-color: #a30000;">
+        <h3>Daftar Data Staff</h3>
+        <span class="close-btn" onclick="closeStaffCard()">&times;</span>
+    </div>
+    <div class="card-body-container">
+        <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Nadia Amanda</span></p>
+                <p><strong style="color: #a30000;">Jabatan:</strong> <span>Finance Staff</span></p>
+                <p><strong style="color: #a30000;">Tahun Bekerja:</strong> <span>2020</span></p>
+            </div>
+        </div>
+      
+        <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Nadia Amanda</span></p>
+                <p><strong style="color: #a30000;">Jabatan:</strong> <span>Finance Staff</span></p>
+                <p><strong style="color: #a30000;">Tahun Bekerja:</strong> <span>2020</span></p>
+            </div>
+        </div>
+
+        <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Nadia Amanda</span></p>
+                <p><strong style="color: #a30000;">Jabatan:</strong> <span>Finance Staff</span></p>
+                <p><strong style="color: #a30000;">Tahun Bekerja:</strong> <span>2020</span></p>
+            </div>
+        </div>
+
+        <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Nadia Amanda</span></p>
+                <p><strong style="color: #a30000;">Jabatan:</strong> <span>Finance Staff</span></p>
+                <p><strong style="color: #a30000;">Tahun Bekerja:</strong> <span>2020</span></p>
+            </div>
+        </div>
+
+        <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Nadia Amanda</span></p>
+                <p><strong style="color: #a30000;">Jabatan:</strong> <span>Finance Staff</span></p>
+                <p><strong style="color: #a30000;">Tahun Bekerja:</strong> <span>2020</span></p>
+            </div>
+        </div>
+
+        <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Nadia Amanda</span></p>
+                <p><strong style="color: #a30000;">Jabatan:</strong> <span>Finance Staff</span></p>
+                <p><strong style="color: #a30000;">Tahun Bekerja:</strong> <span>2020</span></p>
+            </div>
+        </div>
+
+        <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Nadia Amanda</span></p>
+                <p><strong style="color: #a30000;">Jabatan:</strong> <span>Finance Staff</span></p>
+                <p><strong style="color: #a30000;">Tahun Bekerja:</strong> <span>2020</span></p>
+            </div>
+        </div>
+
+        <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Nadia Amanda</span></p>
+                <p><strong style="color: #a30000;">Jabatan:</strong> <span>Finance Staff</span></p>
+                <p><strong style="color: #a30000;">Tahun Bekerja:</strong> <span>2020</span></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="siswaCardBox" class="employee-profile-card">
+    <div class="card-header" style="background-color: #a30000;">
+        <h3>Daftar Data Siswa</h3>
+        <span class="close-btn" onclick="closeSiswaCard()">&times;</span>
+    </div>
+    <div class="card-body-container">
+        <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Vici Lovata</span></p>
+                <p><strong style="color: #a30000;">Kelas:</strong> <span>8 A</span></p>
+                <p><strong style="color: #a30000;">NISN:</strong> <span>0012345678</span></p>
+            </div>
+        </div>
+        
+         <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Vici Lovata</span></p>
+                <p><strong style="color: #a30000;">Kelas:</strong> <span>8 A</span></p>
+                <p><strong style="color: #a30000;">NISN:</strong> <span>0012345678</span></p>
+            </div>
+        </div>
+
+         <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Vici Lovata</span></p>
+                <p><strong style="color: #a30000;">Kelas:</strong> <span>8 A</span></p>
+                <p><strong style="color: #a30000;">NISN:</strong> <span>0012345678</span></p>
+            </div>
+        </div>
+
+         <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Vici Lovata</span></p>
+                <p><strong style="color: #a30000;">Kelas:</strong> <span>8 A</span></p>
+                <p><strong style="color: #a30000;">NISN:</strong> <span>0012345678</span></p>
+            </div>
+        </div>
+
+         <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Vici Lovata</span></p>
+                <p><strong style="color: #a30000;">Kelas:</strong> <span>8 A</span></p>
+                <p><strong style="color: #a30000;">NISN:</strong> <span>0012345678</span></p>
+            </div>
+        </div>
+
+         <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Vici Lovata</span></p>
+                <p><strong style="color: #a30000;">Kelas:</strong> <span>8 A</span></p>
+                <p><strong style="color: #a30000;">NISN:</strong> <span>0012345678</span></p>
+            </div>
+        </div>
+
+         <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Vici Lovata</span></p>
+                <p><strong style="color: #a30000;">Kelas:</strong> <span>8 A</span></p>
+                <p><strong style="color: #a30000;">NISN:</strong> <span>0012345678</span></p>
+            </div>
+        </div>
+
+         <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Vici Lovata</span></p>
+                <p><strong style="color: #a30000;">Kelas:</strong> <span>8 A</span></p>
+                <p><strong style="color: #a30000;">NISN:</strong> <span>0012345678</span></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="osisCardBox" class="employee-profile-card">
+    <div class="card-header" style="background-color: #a30000;">
+        <h3>Daftar Anggota OSIS</h3>
+        <span class="close-btn" onclick="closeOsisCard()">&times;</span>
+    </div>
+    <div class="card-body-container">
+        <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Deby Claudia</span></p>
+                <p><strong style="color: #a30000;">Jabatan:</strong> <span>Ketua OSIS</span></p>
+                <p><strong style="color: #a30000;">Periode:</strong> <span>2025/2026</span></p>
+            </div>
+        </div>
+       
+         <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Deby Claudia</span></p>
+                <p><strong style="color: #a30000;">Jabatan:</strong> <span>Ketua OSIS</span></p>
+                <p><strong style="color: #a30000;">Periode:</strong> <span>2025/2026</span></p>
+            </div>
+        </div>
+
+         <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Deby Claudia</span></p>
+                <p><strong style="color: #a30000;">Jabatan:</strong> <span>Ketua OSIS</span></p>
+                <p><strong style="color: #a30000;">Periode:</strong> <span>2025/2026</span></p>
+            </div>
+        </div>
+
+         <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Deby Claudia</span></p>
+                <p><strong style="color: #a30000;">Jabatan:</strong> <span>Ketua OSIS</span></p>
+                <p><strong style="color: #a30000;">Periode:</strong> <span>2025/2026</span></p>
+            </div>
+        </div>
+
+         <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Deby Claudia</span></p>
+                <p><strong style="color: #a30000;">Jabatan:</strong> <span>Ketua OSIS</span></p>
+                <p><strong style="color: #a30000;">Periode:</strong> <span>2025/2026</span></p>
+            </div>
+        </div>
+
+         <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Deby Claudia</span></p>
+                <p><strong style="color: #a30000;">Jabatan:</strong> <span>Ketua OSIS</span></p>
+                <p><strong style="color: #a30000;">Periode:</strong> <span>2025/2026</span></p>
+            </div>
+        </div>
+
+         <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Deby Claudia</span></p>
+                <p><strong style="color: #a30000;">Jabatan:</strong> <span>Ketua OSIS</span></p>
+                <p><strong style="color: #a30000;">Periode:</strong> <span>2025/2026</span></p>
+            </div>
+        </div>
+
+         <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Deby Claudia</span></p>
+                <p><strong style="color: #a30000;">Jabatan:</strong> <span>Ketua OSIS</span></p>
+                <p><strong style="color: #a30000;">Periode:</strong> <span>2025/2026</span></p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div id="alumniCardBox" class="employee-profile-card">
+    <div class="card-header" style="background-color: #a30000;">
+        <h3>Daftar Alumni</h3>
+        <span class="close-btn" onclick="closeAlumniCard()">&times;</span>
+    </div>
+    <div class="card-body-container">
+        <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Bonita Sari</span></p>
+                <p><strong style="color: #a30000;">Angkatan:</strong> <span>Lulus 2024</span></p>
+                <p><strong style="color: #a30000;">Status:</strong> <span>Kuliah</span></p>
+            </div> 
+        </div>
+
+         <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Bonita Sari</span></p>
+                <p><strong style="color: #a30000;">Angkatan:</strong> <span>Lulus 2024</span></p>
+                <p><strong style="color: #a30000;">Status:</strong> <span>Kuliah</span></p>
+            </div> 
+        </div>
+
+         <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Bonita Sari</span></p>
+                <p><strong style="color: #a30000;">Angkatan:</strong> <span>Lulus 2024</span></p>
+                <p><strong style="color: #a30000;">Status:</strong> <span>Kuliah</span></p>
+            </div> 
+        </div>
+
+         <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Bonita Sari</span></p>
+                <p><strong style="color: #a30000;">Angkatan:</strong> <span>Lulus 2024</span></p>
+                <p><strong style="color: #a30000;">Status:</strong> <span>Kuliah</span></p>
+            </div> 
+        </div>
+
+         <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Bonita Sari</span></p>
+                <p><strong style="color: #a30000;">Angkatan:</strong> <span>Lulus 2024</span></p>
+                <p><strong style="color: #a30000;">Status:</strong> <span>Kuliah</span></p>
+            </div> 
+        </div>
+
+         <div class="single-card">
+            <div class="profile-photo"><img src="https://via.placeholder.com/80" alt="Foto"></div>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Nama:</strong> <span>Bonita Sari</span></p>
+                <p><strong style="color: #a30000;">Angkatan:</strong> <span>Lulus 2024</span></p>
+                <p><strong style="color: #a30000;">Status:</strong> <span>Kuliah</span></p>
+            </div> 
+        </div>
+    </div>
+</div>
+                <div class="navbar-tiga">
+                    <h2 class="menu-trigger" onclick="showKarierCard(event)">Karier</h2>
+                    <div id="karierCardBox" class="employee-profile-card">
+    <div class="card-header" style="background-color: #a30000;">
+        <h3>Lowongan Karier / Posisi Dibuka</h3>
+        <span class="close-btn" onclick="closeKarierCard()">&times;</span>
+    </div>
+    <div class="card-body-container">
+        
+      <div class="single-card" style="text-align: left; align-items: flex-start; width: 280px;">
+            <h4 style="margin: 0 0 10px 0; color: #a30000; font-size: 16px;">Guru Matematika</h4>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Syarat:</strong> <span>S1 Pendidikan Matematika / MIPA</span></p>
+                <p><strong style="color: #a30000;">Pengalaman:</strong> <span>Minimal 2 Tahun</span></p>
+                <p><strong style="color: #a30000;">Status:</strong> <span>Full-Time</span></p>
+            </div>
+            <button style="margin-top: 15px; width: 100%; padding: 8px; background-color: #a30000; color: white; border: none; border-radius: 4px; cursor: pointer;">Lamar Posisi</button>
+        </div>
+
+        <div class="single-card" style="text-align: left; align-items: flex-start; width: 280px;">
+            <h4 style="margin: 0 0 10px 0; color: #a30000; font-size: 16px;">Pustakawan (Librarian)</h4>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Syarat:</strong> <span>S1 Ilmu Perpustakaan</span></p>
+                <p><strong style="color: #a30000;">Keahlian:</strong> <span>Manajemen Buku & Digital Cataloging</span></p>
+                <p><strong style="color: #a30000;">Status:</strong> <span>Full-Time</span></p>
+            </div>
+            <button style="margin-top: 15px; width: 100%; padding: 8px; background-color: #a30000; color: white; border: none; border-radius: 4px; cursor: pointer;">Lamar Posisi</button>
+        </div>
+
+        <div class="single-card" style="text-align: left; align-items: flex-start; width: 280px;">
+            <h4 style="margin: 0 0 10px 0; color: #a30000; font-size: 16px;">Staff Lab Komputer</h4>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Syarat:</strong> <span>D3/S1 Teknik Informatika / PTIK</span></p>
+                <p><strong style="color: #a30000;">Keahlian:</strong> <span>Maintenance PC & Lab Management</span></p>
+                <p><strong style="color: #a30000;">Status:</strong> <span>Full-Time</span></p>
+            </div>
+            <button style="margin-top: 15px; width: 100%; padding: 8px; background-color: #a30000; color: white; border: none; border-radius: 4px; cursor: pointer;">Lamar Posisi</button>
+        </div>
+
+        <div class="single-card" style="text-align: left; align-items: flex-start; width: 280px;">
+            <h4 style="margin: 0 0 10px 0; color: #a30000; font-size: 16px;">Guru Bimbingan Konseling (BK)</h4>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Syarat:</strong> <span>S1 Psikologi / Bimbingan Konseling</span></p>
+                <p><strong style="color: #a30000;">Keahlian:</strong> <span>Konseling Siswa & Komunikasi</span></p>
+                <p><strong style="color: #a30000;">Status:</strong> <span>Full-Time</span></p>
+            </div>
+            <button style="margin-top: 15px; width: 100%; padding: 8px; background-color: #a30000; color: white; border: none; border-radius: 4px; cursor: pointer;">Lamar Posisi</button>
+        </div>
+
+        <div class="single-card" style="text-align: left; align-items: flex-start; width: 280px;">
+            <h4 style="margin: 0 0 10px 0; color: #a30000; font-size: 16px;">Staff Administrasi Akademik</h4>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Syarat:</strong> <span>D3/S1 Semua Jurusan</span></p>
+                <p><strong style="color: #a30000;">Keahlian:</strong> <span>Ms. Office (Excel) & Ketelitian Tinggi</span></p>
+                <p><strong style="color: #a30000;">Status:</strong> <span>Full-Time</span></p>
+            </div>
+            <button style="margin-top: 15px; width: 100%; padding: 8px; background-color: #a30000; color: white; border: none; border-radius: 4px; cursor: pointer;">Lamar Posisi</button>
+        </div>
+
+        <div class="single-card" style="text-align: left; align-items: flex-start; width: 280px;">
+            <h4 style="margin: 0 0 10px 0; color: #a30000; font-size: 16px;">Web Developer Sekolah</h4>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Syarat:</strong> <span>S1 Informatika / Sistem Informasi</span></p>
+                <p><strong style="color: #a30000;">Keahlian:</strong> <span>HTML, CSS, JavaScript, PHP/Node.js</span></p>
+                <p><strong style="color: #a30000;">Status:</strong> <span>Full-Time / Kontrak</span></p>
+            </div>
+            <button style="margin-top: 15px; width: 100%; padding: 8px; background-color: #a30000; color: white; border: none; border-radius: 4px; cursor: pointer;">Lamar Posisi</button>
+        </div>
+
+        <div class="single-card" style="text-align: left; align-items: flex-start; width: 280px;">
+            <h4 style="margin: 0 0 10px 0; color: #a30000; font-size: 16px;">Security (Keamanan)</h4>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Syarat:</strong> <span>Minimal SMA/Sederajat</span></p>
+                <p><strong style="color: #a30000;">Kualifikasi:</strong> <span>Memiliki Sertifikat Gada Pratama</span></p>
+                <p><strong style="color: #a30000;">Status:</strong> <span>Shift-Based</span></p>
+            </div>
+            <button style="margin-top: 15px; width: 100%; padding: 8px; background-color: #a30000; color: white; border: none; border-radius: 4px; cursor: pointer;">Lamar Posisi</button>
+        </div>
+
+        <div class="single-card" style="text-align: left; align-items: flex-start; width: 280px;">
+            <h4 style="margin: 0 0 10px 0; color: #a30000; font-size: 16px;">Content Creator & Sosmed Specialist</h4>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Syarat:</strong> <span>S1 Ilmu Komunikasi / DKV</span></p>
+                <p><strong style="color: #a30000;">Keahlian:</strong> <span>Video Editing & Tren Media Sosial</span></p>
+                <p><strong style="color: #a30000;">Status:</strong> <span>Part-Time / Full-Time</span></p>
+            </div>
+            <button style="margin-top: 15px; width: 100%; padding: 8px; background-color: #a30000; color: white; border: none; border-radius: 4px; cursor: pointer;">Lamar Posisi</button>
+        </div>
+
+    </div>
+</div>
+                </div>
+                <div class="navbar-empat">
+                    <a href="https://moodle.igs.my.id/" target="_blank" class="menu-trigger" style="text-decoration: none;">Moodle</a>
+                </div>
+                <div class="navbar-lima">
+                    <div class="dropdown-container">
+    <p id="textMenuPpdb" class="menu-trigger" onclick="togglePpdbMenu(event)">
+        PPDB <span class="arrow">▾</span>
+    </p>
+    
+    <div id="dropdownPpdb" class="dropdown-card">
+        <a href="#" onclick="aksiDaftar(event)">Daftar</a>
+        <a href="#" onclick="aksiCekLulus(event)">Cek Lulus</a>
+    </div>
+</div>
+
+
+<div id="daftarPpdbBox" class="employee-profile-card">
+    <div class="card-header" style="background-color: #a30000;">
+        <h3>Alur & Jalur Pendaftaran PPDB</h3>
+        <span class="close-btn" onclick="closeDaftarPpdb()">&times;</span>
+    </div>
+    <div class="card-body-container">
+        
+        <div class="single-card" style="text-align: left; align-items: flex-start; width: 260px;">
+            <h4 style="margin: 0 0 10px 0; color: #a30000; font-size: 16px;">Jalur Prestasi</h4>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Kuota:</strong> <span>Apresiasi Akademik/Non-Akademik</span></p>
+                <p><strong style="color: #a30000;">Syarat:</strong> <span>Sertifikat Juara Minimal Kota</span></p>
+            </div>
+            <button style="margin-top: 15px; width: 100%; padding: 8px; background-color: #a30000; color: white; border: none; border-radius: 4px; cursor: pointer;">Isi Formulir</button>
+        </div>
+
+        <div class="single-card" style="text-align: left; align-items: flex-start; width: 260px;">
+            <h4 style="margin: 0 0 10px 0; color: #a30000; font-size: 16px;">Jalur Reguler</h4>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Kuota:</strong> <span>Tes Seleksi Akademik</span></p>
+                <p><strong style="color: #a30000;">Syarat:</strong> <span>Nilai Rapor & Tes Potensi</span></p>
+            </div>
+            <button style="margin-top: 15px; width: 100%; padding: 8px; background-color: #a30000; color: white; border: none; border-radius: 4px; cursor: pointer;">Isi Formulir</button>
+        </div>
+
+    </div>
+</div>
+
+<div id="cekLulusPpdbBox" class="employee-profile-card">
+    <div class="card-header" style="background-color: #a30000;">
+        <h3>Cek Hasil Kelulusan Seleksi</h3>
+        <span class="close-btn" onclick="closeCekLulusPpdb()">&times;</span>
+    </div>
+    <div class="card-body-container">
+        
+        <div class="single-card" style="text-align: center; width: 340px; padding: 25px;">
+            <h4 style="margin: 0 0 15px 0; color: #a30000; font-size: 16px;">Masukkan Nomor Pendaftaran Lo</h4>
+            <input type="text" placeholder="Contoh: PPDB-2026-001" style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;">
+            <button style="width: 100%; padding: 10px; background-color: #a30000; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">Periksa Hasil</button>
+        </div>
+
+    </div>
+</div>
+                </div>
+                <div class="navbar-enam">
+                    <p class="menu-trigger" onclick="showAdministrasiCard(event)">Administrasi</p>
+
+
+                    <div id="administrasiCardBox" class="employee-profile-card">
+    <div class="card-header" style="background-color: #a30000;">
+        <h3>Layanan Administrasi Sekolah</h3>
+        <span class="close-btn" onclick="closeAdministrasiCard()">&times;</span>
+    </div>
+    <div class="card-body-container">
+        
+        <div class="single-card" style="text-align: left; align-items: flex-start; width: 260px;">
+            <h4 style="margin: 0 0 10px 0; color: #a30000; font-size: 16px;">Info SPP & Biaya</h4>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Status:</strong> <span>Pembayaran Semester Genap</span></p>
+                <p><strong style="color: #a30000;">Metode:</strong> <span>Transfer Virtual Account</span></p>
+            </div>
+            <button style="margin-top: 15px; width: 100%; padding: 8px; background-color: #a30000; color: white; border: none; border-radius: 4px; cursor: pointer;">Cek Tagihan</button>
+        </div>
+
+        <div class="single-card" style="text-align: left; align-items: flex-start; width: 260px;">
+            <h4 style="margin: 0 0 10px 0; color: #a30000; font-size: 16px;">Pengajuan Dokumen</h4>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Layanan:</strong> <span>Surat Keterangan Siswa Aktif</span></p>
+                <p><strong style="color: #a30000;">Proses:</strong> <span>1-3 Hari Kerja</span></p>
+            </div>
+            <button style="margin-top: 15px; width: 100%; padding: 8px; background-color: #a30000; color: white; border: none; border-radius: 4px; cursor: pointer;">Ajukan Dokumen</button>
+        </div>
+
+        <div class="single-card" style="text-align: left; align-items: flex-start; width: 260px;">
+            <h4 style="margin: 0 0 10px 0; color: #a30000; font-size: 16px;">Unduhan Berkas</h4>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Berkas:</strong> <span>Formulir Beasiswa & Ekstrakurikuler</span></p>
+                <p><strong style="color: #a30000;">Format:</strong> <span>PDF / Word</span></p>
+            </div>
+            <button style="margin-top: 15px; width: 100%; padding: 8px; background-color: #a30000; color: white; border: none; border-radius: 4px; cursor: pointer;">Download</button>
+        </div>
+
+    </div>
+</div>
+                </div>
+                <div class="navbar-tujuh">
+                    <p class="menu-trigger" onclick="showProfilCard(event)">Profil</p>
+
+                    <div id="profilCardBox" class="employee-profile-card">
+    <div class="card-header" style="background-color: #a30000;">
+        <h3>Profil Instansi / Sekolah</h3>
+        <span class="close-btn" onclick="closeProfilCard()">&times;</span>
+    </div>
+    <div class="card-body-container">
+        
+       <div class="single-card" style="text-align: left; align-items: flex-start; width: 260px;">
+            <h4 style="margin: 0 0 10px 0; color: #a30000; font-size: 16px;">Sejarah Singkat</h4>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Berdiri:</strong> <span>Sejak tahun 2020 dengan komitmen mencetak generasi unggul.</span></p>
+                <p><strong style="color: #a30000;">Perkembangan:</strong> <span>Terus berkembang pesat dengan fasilitas digital modern.</span></p>
+            </div>
+        </div>
+
+        <div class="single-card" style="text-align: left; align-items: flex-start; width: 260px;">
+            <h4 style="margin: 0 0 10px 0; color: #a30000; font-size: 16px;">Keuntungan Sekolah</h4>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Fasilitas:</strong> <span>Gedung full AC, Lab Komputer canggih, dan Perpustakaan Digital.</span></p>
+                <p><strong style="color: #a30000;">Lingkungan:</strong> <span>Lokasi strategis, aman, nyaman, dan mendukung ekosistem belajar digital.</span></p>
+            </div>
+        </div>
+
+        <div class="single-card" style="text-align: left; align-items: flex-start; width: 260px;">
+            <h4 style="margin: 0 0 10px 0; color: #a30000; font-size: 16px;">Visi Sekolah</h4>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Fokus Utama:</strong> <span>Unggul dalam prestasi, kokoh dalam karakter, dan berwawasan global.</span></p>
+            </div>
+        </div>
+
+        <div class="single-card" style="text-align: left; align-items: flex-start; width: 260px;">
+            <h4 style="margin: 0 0 10px 0; color: #a30000; font-size: 16px;">Misi Sekolah</h4>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Pendidikan:</strong> <span>Menyelenggarakan pembelajaran berkualitas dan adaptif teknologi.</span></p>
+                <p><strong style="color: #a30000;">Karakter:</strong> <span>Membentuk generasi siswa yang disiplin, kreatif, dan beretika mulia.</span></p>
+            </div>
+        </div>
+
+        <div class="single-card" style="text-align: left; align-items: flex-start; width: 260px;">
+            <h4 style="margin: 0 0 10px 0; color: #a30000; font-size: 16px;">Kurikulum Belajar</h4>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Metode:</strong> <span>Menggunakan Kurikulum Merdeka yang fleksibel dan interaktif.</span></p>
+                <p><strong style="color: #a30000;">Pengembangan:</strong> <span>Fokus pada literasi digital, penalaran kritis, dan proyek P5.</span></p>
+            </div>
+        </div>
+
+        <div class="single-card" style="text-align: left; align-items: flex-start; width: 260px;">
+            <h4 style="margin: 0 0 10px 0; color: #a30000; font-size: 16px;">Program Unggulan</h4>
+            <div class="profile-info">
+                <p><strong style="color: #a30000;">Akademik:</strong> <span>Coding Club, bimbingan intensif olimpiade sains, dan beasiswa prestasi.</span></p>
+                <p><strong style="color: #a30000;">Kegiatan:</strong> <span>Pertukaran pelajar, kelas minat bakat seni, serta olahraga.</span></p>
+            </div>
+        </div>
+    </div>
+</div>
+                </div>
+                <div class="navbar-delapan">
+                    <h2>Berita</h2>
+                </div>
+                
+            </div>
+        </div>
+        <div class="slide-satu">
+    <div class="carousel-container">
+        
+        <div class="my-slides fade">
+            <video autoplay muted loop playsinline class="banner-media">
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Browser lo ga mendukung tag video.
+            </video>
+            <div class="banner-text">
+                <h2>Selamat Datang di Portal IGS</h2>
+                <p>Mencetak generasi unggul, berkarakter, dan berwawasan global.</p>
+            </div>
+        </div>
+
+        <div class="my-slides fade">
+            <img src="https://via.placeholder.com/1200x500/a30000/ffffff?text=Fasilitas+Gedung+Modern" class="banner-media" alt="Banner 2">
+            <div class="banner-text">
+                <h2>Fasilitas Digital Modern</h2>
+                <p>Ruang kelas full AC dan ekosistem belajar berbasis teknologi.</p>
+            </div>
+        </div>
+
+        <div class="my-slides fade">
+            <img src="https://via.placeholder.com/1200x500/111111/ffffff?text=Prestasi+Siswa+IGS" class="banner-media" alt="Banner 3">
+            <div class="banner-text">
+                <h2>Unggul Dalam Prestasi</h2>
+                <p>Mendukung penuh minat, bakat, dan kreativitas seluruh siswa.</p>
+            </div>
+        </div>
+
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        
+    </div>
+
+    <div style="text-align:center; margin-top: 10px;">
+        <span class="dot" onclick="currentSlide(1)"></span> 
+        <span class="dot" onclick="currentSlide(2)"></span> 
+        <span class="dot" onclick="currentSlide(3)"></span> 
+    </div>
+</div>
+
+<div class="slide-dua">
+    <div class="section-title">
+        <h2>Program Bahasa Asing & Peminatan</h2>
+        <p>Kombinasi program wajib global dan pilihan peminatan bakat masa depan.</p>
+    </div>
+
+    <h3 style="text-align: center; color: #a30000; margin-bottom: 20px; font-size: 20px; border-bottom: 2px solid #a30000; display: table; margin: 0 auto 20px auto; padding-bottom: 5px;">
+        1. Program Wajib (Harus Diikuti)
+    </h3>
+    <div class="languages-container" style="margin-bottom: 40px;">
+        <div class="lang-card" style="border: 2px solid #a30000; background-color: #fffdfd;">
+            <div class="teacher-photo-wrapper">
+                <img src="https://via.placeholder.com/150/a30000/ffffff?text=English" alt="Foto Guru Inggris" class="teacher-photo">
+            </div>
+            <div class="lang-details">
+                <h3>English (Bahasa Inggris)</h3>
+                <span style="background: #a30000; color: white; padding: 2px 8px; font-size: 11px; font-weight: bold; border-radius: 3px; display: inline-block; margin-bottom: 8px;">WAJIB</span>
+                <p class="teacher-name"><strong>Guru:</strong> Mr. Bilal Bani, S.Pd.</p>
+                <p class="lang-desc">Fokus pada TOEFL/IELTS preparation, academic writing, dan global communication skills.</p>
+            </div>
+        </div>
+    </div>
+
+
+    <h3 style="text-align: center; color: #333; margin-bottom: 20px; font-size: 20px; border-bottom: 2px solid #ccc; display: table; margin: 0 auto 20px auto; padding-bottom: 5px;">
+        2. Program Peminatan (Pilih Salah Satu)
+    </h3>
+    <div class="languages-container">
+        
+        <div class="lang-card">
+            <div class="teacher-photo-wrapper">
+                <img src="https://via.placeholder.com/150/a30000/ffffff?text=Mandarin" alt="Foto Guru Mandarin" class="teacher-photo">
+            </div>
+            <div class="lang-details">
+                <h3>Mandarin (华语)</h3>
+                <p class="teacher-name"><strong>Guru:</strong> Lao Shi Susan</p>
+                <p class="lang-desc">Fokus pada kelulusan sertifikasi HSK, percakapan sehari-hari, dan penulisan Hanzi.</p>
+            </div>
+        </div>
+
+        <div class="lang-card">
+            <div class="teacher-photo-wrapper">
+                <img src="https://via.placeholder.com/150/a30000/ffffff?text=Japanese" alt="Foto Guru Jepang" class="teacher-photo">
+            </div>
+            <div class="lang-details">
+                <h3>Japanese (日本語)</h3>
+                <p class="teacher-name"><strong>Guru:</strong> Tamara Sensei</p>
+                <p class="lang-desc">Pembelajaran budaya Jepang, persiapan JLPT, percakapan praktis, dan huruf Kanji.</p>
+            </div>
+        </div>
+
+        <div class="lang-card">
+            <div class="teacher-photo-wrapper">
+                <img src="https://via.placeholder.com/150/a30000/ffffff?text=Coding" alt="Foto Guru Coding" class="teacher-photo">
+            </div>
+            <div class="lang-details">
+                <h3>Coding & Dev</h3>
+                <p class="teacher-name"><strong>Guru:</strong> Mr. Ilham, S.Kom.</p>
+                <p class="lang-desc">Belajar logika pemrograman, pembuatan website (HTML, CSS, JS), dan aplikasi interaktif.</p>
+            </div>
+        </div>
+
+        <div class="lang-card">
+            <div class="teacher-photo-wrapper">
+                <img src="https://via.placeholder.com/150/a30000/ffffff?text=Korean" alt="Foto Guru Korea" class="teacher-photo">
+            </div>
+            <div class="lang-details">
+                <h3>Korean (한국어)</h3>
+                <p class="teacher-name"><strong>Guru:</strong> Putri Seonsaengnim</p>
+                <p class="lang-desc">Fokus pada tata bahasa (Munbeob), persiapan ujian TOPIK, serta pemahaman K-Culture.</p>
+            </div>
+        </div>
+
+        <div class="lang-card">
+            <div class="teacher-photo-wrapper">
+                <img src="https://via.placeholder.com/150/a30000/ffffff?text=France" alt="Foto Guru Prancis" class="teacher-photo">
+            </div>
+            <div class="lang-details">
+                <h3>French (Français)</h3>
+                <p class="teacher-name"><strong>Guru:</strong> Madame Alex, M.Pd.</p>
+                <p class="lang-desc">Dasar-dasar pelafalan Prancis, tata bahasa standar Eropa (DELF A1/A2), dan percakapan.</p>
+            </div>
+        </div>
+
+        <div class="lang-card">
+            <div class="teacher-photo-wrapper">
+                <img src="https://via.placeholder.com/150/a30000/ffffff?text=Germany" alt="Foto Guru Jerman" class="teacher-photo">
+            </div>
+            <div class="lang-details">
+                <h3>German (Deutsch)</h3>
+                <p class="teacher-name"><strong>Guru:</strong> Herr Axel</p>
+                <p class="lang-desc">Penguasaan kosa kata Jerman, persiapan studi ke Jerman, dan sertifikasi Goethe-Zertifikat.</p>
+            </div>
+        </div>
+
+        <div class="lang-card">
+            <div class="teacher-photo-wrapper">
+                <img src="https://via.placeholder.com/150/a30000/ffffff?text=DKV" alt="Foto Guru DKV" class="teacher-photo">
+            </div>
+            <div class="lang-details">
+                <h3>DKV (Desain Grafis)</h3>
+                <p class="teacher-name"><strong>Guru:</strong> Kak Sarah, S.Ds.</p>
+                <p class="lang-desc">Belajar dasar ilustrasi digital, editing video, branding, dan penggunaan aplikasi desain modern.</p>
+            </div>
+        </div>
+
+        <div class="lang-card">
+            <div class="teacher-photo-wrapper">
+                <img src="https://via.placeholder.com/150/a30000/ffffff?text=Spanish" alt="Foto Guru Spanyol" class="teacher-photo">
+            </div>
+            <div class="lang-details">
+                <h3>Spanish (Español)</h3>
+                <p class="teacher-name"><strong>Guru:</strong> Señorita Chelsi</p>
+                <p class="lang-desc">Belajar dasar percakapan Spanyol, tata bahasa standar (DELE), dan pengenalan budaya Hispanik.</p>
+            </div>
+        </div>
+
+        <div class="lang-card">
+            <div class="teacher-photo-wrapper">
+                <img src="https://via.placeholder.com/150/a30000/ffffff?text=Russian" alt="Foto Guru Rusia" class="teacher-photo">
+            </div>
+            <div class="lang-details">
+                <h3>Russian (Русский)</h3>
+                <p class="teacher-name"><strong>Guru:</strong> Mr. Vici Morozov</p>
+                <p class="lang-desc">Penguasaan huruf Sirilik (Cyrillic), pelafalan aksen Rusia, serta dasar komunikasi sehari-hari.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="slide-tiga">
+    <div class="section-title">
+        <h2>Profil Pimpinan Yayasan</h2>
+        <p>Mengenal lebih dekat sosok di balik perkembangan dan kesuksesan lembaga.</p>
+    </div>
+
+    <div class="leader-profile-container">
+        <div class="leader-photo-section">
+            <img src="https://via.placeholder.com/300/a30000/ffffff?text=Ko+Jony" alt="Foto Ko Jony" class="leader-img">
+            <div class="leader-badge">Ketua Yayasan</div>
+        </div>
+
+        <div class="leader-info-section">
+            <h3 class="leader-name">Ko Jony</h3>
+            <p class="leader-title">Ketua Yayasan Ignatius Global School</p>
+            <hr class="leader-divider">
+            
+            <div class="leader-quote">
+                <p>"Pendidikan bukan hanya tentang mentransfer ilmu, tetapi tentang membentuk karakter generasi muda yang adaptif, cerdas, dan siap berdampak positif bagi dunia global."</p>
+            </div>
+
+            <div class="leader-desc">
+                <p>Di bawah kepemimpinan <strong>Ko Jony</strong>, yayasan terus berkomitmen untuk menghadirkan fasilitas digital terbaik, kurikulum yang relevan, serta lingkungan belajar yang suportif bagi seluruh siswa demi meraih masa depan yang gemilang.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="slide-empat">
+    <div class="section-title">
+        <h2>Prestasi Gemilang Siswa IGS</h2>
+        <p>Bukti nyata kualitas pendidikan dan dedikasi siswa dalam meraih mimpi.</p>
+    </div>
+
+    <div class="achievements-container">
+        
+        <div class="achievements-card">
+            <div class="achievements-img-wrapper">
+                <img src="https://via.placeholder.com/400x250/a30000/ffffff?text=Juara+Olimpiade+Sains" alt="Prestasi Olimpiade">
+                <div class="achievements-tag">Olimpiade</div>
+            </div>
+            <div class="achievements-content">
+                <h3>Medali Emas OSN Informatika 2025</h3>
+                <p>Siswa IGS berhasil menyabet medali emas dalam ajang Olimpiade Sains Nasional tingkat Nasional.</p>
+                <a href="detail-prestasi-1.html" class="read-more-btn">Baca Selengkapnya &raquo;</a>
+            </div>
+        </div>
+
+        <div class="achievements-card">
+            <div class="achievements-img-wrapper">
+                <img src="https://via.placeholder.com/400x250/333333/ffffff?text=University+Acceptance" alt="Diterima Universitas">
+                <div class="achievements-tag">Universitas</div>
+            </div>
+            <div class="achievements-content">
+                <h3>Lulus di NTU Singapore & UI</h3>
+                <p>Sebanyak 15 siswa angkatan 2024 berhasil menembus universitas top dunia dan PTN favorit Indonesia.</p>
+                <a href="detail-prestasi-2.html" class="read-more-btn">Baca Selengkapnya &raquo;</a>
+            </div>
+        </div>
+
+        <div class="achievements-card">
+            <div class="achievements-img-wrapper">
+                <img src="https://via.placeholder.com/400x250/a30000/ffffff?text=Juara+Debat+Bahasa+Inggris" alt="Juara Lomba">
+                <div class="achievements-tag">Lomba Umum</div>
+            </div>
+            <div class="achievements-content">
+                <h3>Juara 1 National English Debate</h3>
+                <p>Tim debat IGS membuktikan keunggulan bahasa asing dengan menjuarai kompetisi debat nasional.</p>
+                <a href="detail-prestasi-3.html" class="read-more-btn">Baca Selengkapnya &raquo;</a>
+            </div>
+        </div>
+        <div class="achievements-card">
+            <div class="achievements-img-wrapper">
+                <img src="https://via.placeholder.com/400x250/333333/ffffff?text=Paduan+Suara+IGS" alt="Prestasi Seni">
+                <div class="achievements-tag">Seni & Budaya</div>
+            </div>
+            <div class="achievements-content">
+                <h3>Grand Prix di Festival Paduan Suara Internasional</h3>
+                <p>Tim Paduan Suara IGS sukses meraih penghargaan tertinggi (Grand Prix) dalam kompetisi internasional di Bali.</p>
+                <a href="detail-prestasi-4.html" class="read-more-btn">Baca Selengkapnya &raquo;</a>
+            </div>
+        </div>
+
+        <div class="achievements-card">
+            <div class="achievements-img-wrapper">
+                <img src="https://via.placeholder.com/400x250/a30000/ffffff?text=Juara+Futsal+IGS" alt="Prestasi Olahraga">
+                <div class="achievements-tag">Olahraga</div>
+            </div>
+            <div class="achievements-content">
+                <h3>Juara 1 Turnamen Futsal Tingkat Provinsi</h3>
+                <p>Tim Futsal IGS berhasil membawa pulang piala bergilir setelah menumbangkan rival berat di babak final yang sengit.</p>
+                <a href="detail-prestasi-5.html" class="read-more-btn">Baca Selengkapnya &raquo;</a>
+            </div>
+        </div>
+
+        <div class="achievements-card">
+            <div class="achievements-img-wrapper">
+                <img src="https://via.placeholder.com/400x250/333333/ffffff?text=Siswa+Teladan" alt="Siswa Berprestasi">
+                <div class="achievements-tag">Penghargaan</div>
+            </div>
+            <div class="achievements-content">
+                <h3>Siswa IGS Terpilih dalam Youth Leadership Forum</h3>
+                <p>Perwakilan siswa kelas 8 berhasil terpilih sebagai delegasi muda dalam forum kepemimpinan remaja tingkat Asia.</p>
+                <a href="detail-prestasi-6.html" class="read-more-btn">Baca Selengkapnya &raquo;</a>
+            </div>
+        </div>
+
+      
+
+    </div>
+</div>
+
+<div class="slide-lima">
+    <div class="section-title">
+        <h2 style="color: #a30000;">Hubungi Kami</h2>
+        <p>Kritik, saran, dan masukan lo sangat berharga untuk kemajuan sekolah kami.</p>
+    </div>
+
+    <div class="form-container">
+        <form action="#" method="POST" onsubmit="alert('Terima kasih atas kritik dan sarannya!'); return false;">
+            
+            <div class="form-group">
+                <label for="input-nama">Nama Lengkap</label>
+                <input type="text" id="input-nama" name="nama" placeholder="Masukkan nama lengkap lo..." required>
+            </div>
+
+            <div class="form-group">
+                <label for="input-email">Alamat Email</label>
+                <input type="email" id="input-email" name="email" placeholder="contoh@email.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="input-pesan">Pesan, Kritik, atau Saran</label>
+                <textarea id="input-pesan" name="pesan" rows="5" placeholder="Tulis kritik dan saran lo di sini..." required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Kirim Pesan</button>
+            
+        </form>
+    </div>
+</div>
+
+<div class="slide-enam">
+    <div class="section-title">
+        <h2>Gallery Kegiatan & Lingkungan IGS</h2>
+        <p>Sekilas dokumentasi visual dari aktivitas dan fasilitas terbaik di sekolah kami.</p>
+    </div>
+
+    <div class="gallery-container">
+        
+        <div class="photo-card">
+            <img src="https://via.placeholder.com/400x400/a30000/ffffff?text=Gedung+Sekolah" alt="Dokumentasi IGS 1">
+        </div>
+
+        <div class="photo-card">
+            <img src="https://via.placeholder.com/400x400/111111/ffffff?text=Fasilitas+Lab" alt="Dokumentasi IGS 2">
+        </div>
+
+        <div class="photo-card">
+            <img src="https://via.placeholder.com/400x400/a30000/ffffff?text=Kegiatan+Belajar" alt="Dokumentasi IGS 3">
+        </div>
+
+        <div class="photo-card">
+            <img src="https://via.placeholder.com/400x400/111111/ffffff?text=Upacara+Bendera" alt="Dokumentasi IGS 4">
+        </div>
+
+        <div class="photo-card">
+            <img src="https://via.placeholder.com/400x400/a30000/ffffff?text=Acara+Classmeeting" alt="Dokumentasi IGS 5">
+        </div>
+
+        <div class="photo-card">
+            <img src="https://via.placeholder.com/400x400/111111/ffffff?text=Perpustakaan" alt="Dokumentasi IGS 6">
+        </div>
+
+    </div>
+</div>
+
+<footer class="main-footer">
+    <div class="footer-container">
+        
+        <div class="footer-column footer-brand">
+            <div class="logo-wrapper">
+                <img src="igs.jpg" alt="Logo IGS" class="footer-logo">
+            </div>
+            <h3>Ignatius Global School</h3>
+            <p>Mencetak generasi unggul, berkarakter, dan berwawasan global di era digital.</p>
+        </div>
+
+        <div class="footer-column footer-contact">
+            <h4>Informasi & Kontak</h4>
+            <ul class="contact-list">
+                <li><strong>Alamat:</strong> Jl. Veteran No. 9B, Palembang, Sumatera Selatan</li>
+                <li><strong>No. HP:</strong> +62 711 322222</li>
+                <li><strong>Email:</strong> info@igs.sch.id</li>
+            </ul>
+            
+            <h4 style="margin-top: 20px;">Jam Operasional</h4>
+            <ul class="contact-list">
+                <li><strong>Senin - Jumat:</strong> 07.00 - 15.30 WIB</li>
+                <li><strong>Sabtu - Minggu:</strong> Libur</li>
+            </ul>
+        </div>
+
+        <div class="footer-column footer-social">
+            <h4>Media Sosial</h4>
+            <p>Ikuti terus perkembangan dan kegiatan seru kami melalui platform resmi:</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/ignatiusglobalschool/" target="_blank" class="social-btn instagram-btn">
+                    Instagram
+                </a>
+                <a href="https://www.youtube.com/@IgnatiusGlobalSchool" target="_blank" class="social-btn youtube-btn">
+                    YouTube
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Ignatius Global School. Designed & Developed by <strong>Elisabet</strong>. All Rights Reserved.</p>
+    </div>
+</footer>
+    </div>
+    <script>
+function toggleMenu(event) {
+    event.stopPropagation(); 
+    var menuCard = document.getElementById("dropdownMenu");
+    var menuText = document.getElementById("textMenuData");
+    menuCard.classList.toggle("show-dropdown");
+    menuText.classList.toggle("active");
+}
+
+function showKaryawanCard(event) {
+    event.preventDefault(); 
+    
+    var card = document.getElementById("karyawanCardBox");
+    card.style.display = "block";
+    
+    var menuCard = document.getElementById("dropdownMenu");
+    var menuText = document.getElementById("textMenuData");
+    menuCard.classList.remove("show-dropdown");
+    menuText.classList.remove("active");
+}
+
+function closeKaryawanCard() {
+    var card = document.getElementById("karyawanCardBox");
+    card.style.display = "none";
+}
+
+window.onclick = function(event) {
+    var menuCard = document.getElementById("dropdownMenu");
+    var menuText = document.getElementById("textMenuData");
+
+    if (menuCard && menuCard.classList.contains('show-dropdown')) {
+        menuCard.classList.remove('show-dropdown');
+        menuText.classList.remove('active');
+    }
+}
+
+function showKaryawanCard(event) {
+    event.preventDefault();
+    
+    var card = document.getElementById("karyawanCardBox");
+    card.style.display = "block";
+    
+    var menuCard = document.getElementById("dropdownMenu");
+    var menuText = document.getElementById("textMenuData");
+    menuCard.classList.remove("show-dropdown");
+    menuText.classList.remove("active");
+}
+
+function closeKaryawanCard() {
+    var card = document.getElementById("karyawanCardBox");
+    card.style.display = "none";
+}
+
+function closeDropdownMenu() {
+    var menuCard = document.getElementById("dropdownMenu");
+    var menuText = document.getElementById("textMenuData");
+    if(menuCard) menuCard.classList.remove("show-dropdown");
+    if(menuText) menuText.classList.remove("active");
+}
+
+function showStaffCard(event) {
+    event.preventDefault();
+    document.getElementById("staffCardBox").style.display = "block";
+    closeDropdownMenu();
+}
+function closeStaffCard() {
+    document.getElementById("staffCardBox").style.display = "none";
+}
+
+function showSiswaCard(event) {
+    event.preventDefault();
+    document.getElementById("siswaCardBox").style.display = "block";
+    closeDropdownMenu();
+}
+function closeSiswaCard() {
+    document.getElementById("siswaCardBox").style.display = "none";
+}
+
+function showOsisCard(event) {
+    event.preventDefault();
+    document.getElementById("osisCardBox").style.display = "block";
+    closeDropdownMenu();
+}
+function closeOsisCard() {
+    document.getElementById("osisCardBox").style.display = "none";
+}
+
+function showAlumniCard(event) {
+    event.preventDefault();
+    document.getElementById("alumniCardBox").style.display = "block";
+    closeDropdownMenu();
+}
+function closeAlumniCard() {
+    document.getElementById("alumniCardBox").style.display = "none";
+}
+
+
+
+function showKarierCard(event) {
+    event.preventDefault();
+    document.getElementById("karierCardBox").style.display = "block";
+    
+    closeDropdownMenu(); 
+}
+
+function closeKarierCard() {
+    document.getElementById("karierCardBox").style.display = "none";
+}
+function togglePpdbMenu(event) {
+    event.stopPropagation(); 
+
+    var ppdbCard = document.getElementById("dropdownPpdb");
+    var ppdbText = document.getElementById("textMenuPpdb");
+
+    var dataCard = document.getElementById("dropdownMenu");
+    var dataText = document.getElementById("textMenuData");
+    if (dataCard) dataCard.classList.remove("show-dropdown");
+    if (dataText) dataText.classList.remove("active");
+
+    ppdbCard.classList.toggle("show-dropdown");
+    ppdbText.classList.toggle("active");
+}
+
+function closeAllDropdowns() {
+    var ppdbCard = document.getElementById("dropdownPpdb");
+    var ppdbText = document.getElementById("textMenuPpdb");
+    if (ppdbCard) ppdbCard.classList.remove("show-dropdown");
+    if (ppdbText) ppdbText.classList.remove("active");
+}
+
+function aksiDaftar(event) {
+    event.preventDefault();
+    document.getElementById("daftarPpdbBox").style.display = "block";
+    closeAllDropdowns();
+}
+function closeDaftarPpdb() {
+    document.getElementById("daftarPpdbBox").style.display = "none";
+}
+
+function aksiCekLulus(event) {
+    event.preventDefault();
+    document.getElementById("cekLulusPpdbBox").style.display = "block";
+    closeAllDropdowns();
+}
+function closeCekLulusPpdb() {
+    document.getElementById("cekLulusPpdbBox").style.display = "none";
+}
+
+window.onclick = function(event) {
+    var dataCard = document.getElementById("dropdownMenu");
+    var dataText = document.getElementById("textMenuData");
+    var ppdbCard = document.getElementById("dropdownPpdb");
+    var ppdbText = document.getElementById("textMenuPpdb");
+
+    if (dataCard && dataCard.classList.contains('show-dropdown')) {
+        dataCard.classList.remove('show-dropdown');
+        dataText.classList.remove('active');
+    }
+    if (ppdbCard && ppdbCard.classList.contains('show-dropdown')) {
+        ppdbCard.classList.remove('show-dropdown');
+        ppdbText.classList.remove('active');
+    }
+}
+
+
+function showAdministrasiCard(event) {
+    event.preventDefault();
+    document.getElementById("administrasiCardBox").style.display = "block";
+    
+    if (typeof closeAllDropdowns === "function") closeAllDropdowns();
+    if (typeof closeDropdownMenu === "function") closeDropdownMenu();
+}
+
+function closeAdministrasiCard() {
+    document.getElementById("administrasiCardBox").style.display = "none";
+}
+
+
+function showProfilCard(event) {
+    event.preventDefault();
+    document.getElementById("profilCardBox").style.display = "block";
+    
+    if (typeof closeAllDropdowns === "function") closeAllDropdowns();
+    if (typeof closeDropdownMenu === "function") closeDropdownMenu();
+}
+
+function closeProfilCard() {
+    document.getElementById("profilCardBox").style.display = "none";
+}
+
+var slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+    showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+    showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+    var i;
+    var slides = document.getElementsByClassName("my-slides");
+    var dots = document.getElementsByClassName("dot");
+    
+    if (n > slides.length) { slideIndex = 1 }    
+    if (n < 1) { slideIndex = slides.length }
+    
+    for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";  
+    }
+    
+    for (i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+    }
+    
+    slides[slideIndex-1].style.display = "block";  
+    dots[slideIndex-1].className += " active";
+}
+    </script>
+</body>
+</html>
